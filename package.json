@@ -1,0 +1,1 @@
+{"name":"yzauas-solutions","private":true,"scripts":{"build":"mkdir -p dist && cp index.html dist/","dev":"python3 -m http.server 5173"},"version":"1.0.0"}
